@@ -1,0 +1,1094 @@
+/* ===================================================== */
+/* BODY */
+/* ===================================================== */
+
+body{
+font-family:"Comic Sans MS", "Chalkboard SE", "Comic Neue", "Trebuchet MS", "Helvetica Neue", Arial, sans-serif;
+background:var(--page-bg, #e9f6ff);
+transition:background 0.4s;
+text-align:center;
+margin:0;
+padding:0;
+overflow-x:hidden;
+}
+
+
+/* ===================================================== */
+/* HEADER */
+/* ===================================================== */
+
+header{
+background:white;
+padding:6px 10px;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+h1{
+font-size:2em;
+color:#222;
+text-shadow:1px 1px #ccc;
+margin:3px 0;
+}
+
+.button-row{
+margin-top:5px;
+}
+
+.button-row button{
+
+font-family:inherit;
+background:#3ecf5b;
+color:white;
+
+border:none;
+border-radius:15px;
+
+padding:12px 22px;
+
+font-weight:bold;
+font-size:1.2em;
+
+margin:5px;
+
+cursor:pointer;
+
+box-shadow:0 5px #2fa04a;
+
+transition:transform 0.15s;
+
+}
+
+.button-row button:hover{
+transform:scale(1.08);
+}
+
+
+/* ===================================================== */
+/* 🎨 THEME DROPDOWN (MATCH HEADER BUTTON STYLE) */
+/* ===================================================== */
+
+#themeSelector{
+
+font-family:inherit;
+background-color:#ff9800;
+color:white;
+
+border:none;
+border-radius:15px;
+
+padding:12px 36px 12px 22px;
+
+font-weight:bold;
+font-size:1.2em;
+
+margin:5px;
+
+cursor:pointer;
+
+box-shadow:0 5px #c66900;
+
+appearance:none;
+-webkit-appearance:none;
+
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='white'%3E%3Cpolygon points='0,0 18,0 9,10'/%3E%3C/svg%3E");
+
+background-repeat:no-repeat;
+background-position:right 12px center;
+
+}
+
+#goalSelector{
+font-family:inherit;
+background-color:#ff4fa3;
+color:white;
+border:none;
+border-radius:15px;
+padding:12px 36px 12px 18px;
+font-weight:bold;
+font-size:1.2em;
+margin:5px;
+cursor:pointer;
+box-shadow:0 5px #c2186b;
+appearance:none;
+-webkit-appearance:none;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='white'%3E%3Cpolygon points='0,0 18,0 9,10'/%3E%3C/svg%3E");
+background-repeat:no-repeat;
+background-position:right 12px center;
+}
+#goalSelector:hover{ transform:scale(1.08); }
+#goalSelector:disabled, #themeSelector:disabled{ opacity:0.6; cursor:not-allowed; }
+
+#themeSelector option,
+#goalSelector option,
+#rigSelector option{
+color:#222;
+background:#fff;
+}
+
+/* hover effect like buttons */
+
+#themeSelector:hover{
+transform:scale(1.08);
+}
+
+/* dropdown arrow spacing */
+
+#themeSelector{
+padding-right:35px;
+}
+/* ===================================================== */
+/* 🎨 END OF THEME DROPDOWN */
+/* ===================================================== */
+
+
+/* ===================================================== */
+/* 🎮 GAMEPLAY DROPDOWN (MATCH HEADER BUTTON STYLE) */
+/* ===================================================== */
+
+#rigSelector{
+
+font-family:inherit;
+-webkit-appearance:none;
+background-color:#3ecf5b;
+color:white;
+
+border:none;
+border-radius:15px;
+
+padding:12px 36px 12px 22px;
+
+font-weight:bold;
+font-size:1.2em;
+
+margin:5px;
+
+cursor:pointer;
+
+box-shadow:0 5px #2fa04a;
+
+appearance:none;
+
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='white'%3E%3Cpolygon points='0,0 18,0 9,10'/%3E%3C/svg%3E");
+
+background-repeat:no-repeat;
+background-position:right 12px center;
+
+}
+
+/* hover like buttons */
+#rigSelector:hover{
+transform:scale(1.08);
+}
+
+/* ===================================================== */
+/* END GAMEPLAY DROPDOWN */
+/* ===================================================== */
+
+
+
+
+
+/* ===================================================== */
+/* MAIN LAYOUT */
+/* ===================================================== */
+
+#game-container{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+margin:10px;
+gap:30px;
+}
+
+
+
+/* ===================================================== */
+/* ⭐⭐⭐⭐⭐ PHONICS ENGINE — COPY AND PASTE THIS PART ⭐⭐⭐⭐⭐ */
+/* ===================================================== */
+
+#left-panel{
+width:40%;
+text-align:center;
+}
+
+#image{
+width:90%;
+max-width:480px;
+border-radius:15px;
+margin-top:5px;
+transition:transform 0.3s ease;
+}
+
+#letters{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:12px;
+margin:20px 0;
+}
+
+.letter-btn{
+
+aspect-ratio:1/1;
+flex:1 1 0;
+
+min-width:60px;
+max-width:130px;
+
+font-size:5rem;
+font-weight:bold;
+
+background:linear-gradient(145deg,#0a84ff,#0066cc);
+color:white;
+
+border-radius:25px;
+border:4px solid white;
+
+cursor:pointer;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+box-shadow:
+6px 6px 12px rgba(0,0,0,0.25),
+-4px -4px 10px rgba(255,255,255,0.6),
+inset -4px -4px 8px rgba(0,0,0,0.25),
+inset 4px 4px 8px rgba(255,255,255,0.7);
+
+transition:all 0.15s ease;
+
+animation:bounceVibrateGroup 0.8s infinite;
+
+}
+
+.letter-btn:active{
+transform:scale(0.92);
+box-shadow:
+inset 6px 6px 12px rgba(0,0,0,0.35),
+inset -4px -4px 10px rgba(255,255,255,0.6);
+}
+
+.letter-btn.selected{
+background:linear-gradient(145deg,#ffb347,#ff7f24);
+animation:none;
+}
+
+.letter-btn.blended{
+background:linear-gradient(145deg,#ffe066,#ffcc00);
+color:black;
+animation:blendBounce 0.6s 3;
+}
+
+@keyframes bounceVibrateGroup{
+0%,100%{transform:scale(1);}
+50%{transform:scale(1.05);}
+}
+
+@keyframes blendBounce{
+0%{transform:scale(1)}
+50%{transform:scale(1.18)}
+100%{transform:scale(1)}
+}
+
+#blendBtn{
+
+width:min(500px, 90vw);
+
+font-size:2em;
+font-weight:bold;
+
+padding:20px 0;
+
+margin:10px auto;
+
+border-radius:25px;
+border:4px solid white;
+
+background:linear-gradient(145deg,#3ecf5b,#2fa04a);
+color:white;
+
+cursor:pointer;
+
+box-shadow:
+6px 6px 12px rgba(0,0,0,0.3),
+-4px -4px 10px rgba(255,255,255,0.7),
+inset -3px -3px 6px rgba(0,0,0,0.25),
+inset 3px 3px 6px rgba(255,255,255,0.8);
+
+transition:all 0.2s ease;
+
+}
+
+#blendBtn.ready{
+animation:blendPulse 1s infinite;
+}
+
+@keyframes blendPulse{
+
+0%{transform:scale(1)}
+
+50%{transform:scale(1.1)}
+
+100%{transform:scale(1)}
+
+}
+
+/* ===================================================== */
+/* ⭐⭐⭐⭐⭐ END PHONICS ENGINE — COPY AND PASTE THIS PART ⭐⭐⭐⭐⭐ */
+/* ===================================================== */
+
+
+
+
+
+
+
+
+
+
+/* ===================================================== */
+/* ⭐⭐⭐ GAME ENGINE – WHEEL */
+/* ===================================================== */
+
+#right-panel{
+width:60%;
+text-align:center;
+}
+
+.scoreboard{
+display:flex;
+justify-content:center;
+gap:60px;
+margin-bottom:20px;
+}
+
+.team{
+font-size:28px;
+background:white;
+padding:15px 25px;
+border-radius:16px;
+border:6px solid transparent;
+transition:0.3s;
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.team-emoji{
+font-size:58px;
+}
+
+.goal{
+display:flex;
+gap:6px;
+}
+
+.apple{
+font-size:58px;
+transition:0.3s;
+}
+
+.apple.muted{
+filter:grayscale(100%);
+opacity:0.35;
+}
+
+.apple-highlight{
+animation:appleBounce 0.9s ease;
+outline:6px solid white;
+border-radius:50%;
+}
+
+@keyframes appleBounce{
+
+0%{transform:scale(0.6);}
+20%{transform:scale(1.4);}
+40%{transform:scale(0.9);}
+60%{transform:scale(1.25);}
+80%{transform:scale(0.95);}
+100%{transform:scale(1);}
+
+}
+
+
+
+.dog.active{
+border-color:#ff3b3b;
+box-shadow:0 0 20px #ff3b3b;
+
+animation:teamPulse 1.3s infinite;
+}
+
+.tiger.active{
+border-color:#2f80ff;
+box-shadow:0 0 20px #2f80ff;
+
+animation:teamPulse 1.3s infinite;
+}
+/* ===================================================== */
+/* TEAM TURN PULSE ANIMATION */
+/* ===================================================== */
+
+@keyframes teamPulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.05);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+
+/* instructions follow the theme text colour */
+.instructions{
+color:var(--page-text, #222);
+font-size:clamp(13px, 1.5vw, 19px);
+font-weight:bold;
+margin:6px 0 10px;
+white-space:nowrap;
+overflow:hidden;
+text-overflow:ellipsis;
+}
+
+
+/* ===================================================== */
+/* 🎡 WHEEL — rim with lights, shiny wheel, glam pointer */
+/* ===================================================== */
+
+.wheel-container{
+--wheel-size:min(600px, 92vw);
+position:relative;
+width:var(--wheel-size);
+margin:40px auto 30px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* thick shiny rim (two theme colours) */
+.wheel-rim{
+position:relative;
+width:100%;
+aspect-ratio:1/1;
+border-radius:50%;
+padding:3.6%;
+box-sizing:border-box;
+background:
+radial-gradient(circle, transparent 60%, rgba(255,255,255,0.35) 64%, transparent 70%),
+repeating-conic-gradient(var(--rim1,#ff595e) 0 15deg, var(--rim2,#ffca3a) 15deg 30deg);
+box-shadow:
+0 0 0 5px #fff,
+0 0 0 9px var(--rim1,#ff595e),
+0 14px 30px rgba(0,0,0,0.3),
+0 0 40px 6px var(--glow,#ff595e);
+transition:box-shadow 0.3s;
+}
+
+/* the wheel itself */
+#wheel{
+display:block;
+width:100%;
+height:auto;
+border-radius:50%;
+box-shadow:inset 0 0 20px rgba(0,0,0,0.3), 0 0 0 4px rgba(255,255,255,0.8);
+will-change:transform;
+}
+
+/* glow gets stronger while spinning */
+.wheel-container.spinning .wheel-rim{
+box-shadow:
+0 0 0 5px #fff,
+0 0 0 9px var(--rim1,#ff595e),
+0 14px 30px rgba(0,0,0,0.3),
+0 0 70px 18px var(--glow,#ff595e);
+}
+
+/* the pointer jumps too */
+.wheel-container.landed .pointer{
+animation:pointerSquish 1.1s ease-out;
+}
+
+@keyframes pointerSquish{
+0%,100%{transform:translateX(-50%) scale(1,1);}
+18%{transform:translateX(-50%) translateY(4px) scale(1.15,0.85);}
+40%{transform:translateX(-50%) translateY(-6px) scale(0.92,1.1);}
+65%{transform:translateX(-50%) scale(1.04,0.97);}
+}
+
+
+/* ===================================================== */
+/* 📍 POINTER — theme badge + shiny arrow                */
+/* ===================================================== */
+
+.pointer{
+position:absolute;
+top:-30px;
+left:50%;
+transform:translateX(-50%);
+z-index:6;
+display:flex;
+flex-direction:column;
+align-items:center;
+transform-origin:50% 20%;
+filter:drop-shadow(0 4px 4px rgba(0,0,0,0.35));
+pointer-events:none;
+}
+
+.pointer-arrow{
+position:relative;
+width:62px;
+height:72px;
+background:#fff;
+clip-path:polygon(0 0, 100% 0, 50% 100%);
+-webkit-clip-path:polygon(0 0, 100% 0, 50% 100%);
+}
+
+/* coloured arrow inside a white outline, with a shine */
+.pointer-arrow::after{
+content:"";
+position:absolute;
+inset:5px 7px 9px 7px;
+background:
+linear-gradient(100deg, rgba(255,255,255,0.7) 0 25%, transparent 40%),
+linear-gradient(180deg, var(--pointer,#ff3b3b), var(--pointer,#ff3b3b));
+clip-path:polygon(0 0, 100% 0, 50% 100%);
+-webkit-clip-path:polygon(0 0, 100% 0, 50% 100%);
+}
+
+/* ===================================================== */
+/* 🟩 CENTER SPIN BUTTON (the hub)                       */
+/* ===================================================== */
+
+.spin-btn{
+
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+
+width:clamp(84px, 21%, 130px);
+aspect-ratio:1/1;
+height:auto;
+
+border-radius:50%;
+
+font-family:inherit;
+font-size:clamp(18px, 4.4vw, 28px);
+font-weight:900;
+letter-spacing:1px;
+
+background:
+radial-gradient(circle at 35% 28%, rgba(255,255,255,0.85) 0 12%, transparent 30%),
+radial-gradient(circle, var(--hub1,#ffd84d), var(--hub2,#ff9f1c));
+color:var(--hub-text,#5a2d00);
+
+border:6px solid #fff;
+
+cursor:pointer;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+z-index:5;
+
+box-shadow:0 0 0 4px var(--rim1,#ff595e), 0 8px 16px rgba(0,0,0,0.3);
+
+}
+
+
+/* ===================================================== */
+/* 🟩 MUTED STATE (disabled spin) */
+/* ===================================================== */
+
+.spin-btn.muted{
+
+filter:grayscale(0.6);
+opacity:0.75;
+cursor:not-allowed;
+animation:none;
+
+}
+
+
+/* ===================================================== */
+/* 🟩 ACTIVE STATE (spin ready — glowing and pulsing) */
+/* ===================================================== */
+
+.spin-btn.active{
+
+animation:spinPulse 1s infinite;
+
+}
+
+@keyframes spinPulse{
+
+0%,100%{
+transform:translate(-50%,-50%) scale(1);
+box-shadow:0 0 0 4px var(--rim1,#ff595e), 0 0 18px 6px var(--hub1,#ffd84d), 0 8px 16px rgba(0,0,0,0.3);
+}
+
+50%{
+transform:translate(-50%,-50%) scale(1.12);
+box-shadow:0 0 0 4px var(--rim1,#ff595e), 0 0 38px 16px var(--hub1,#ffd84d), 0 8px 16px rgba(0,0,0,0.3);
+}
+
+}
+
+/* press down + bounce up when spun */
+.spin-btn.pressed{
+animation:hubPress 0.5s cubic-bezier(.3,1.8,.5,1);
+}
+
+@keyframes hubPress{
+0%{transform:translate(-50%,-50%) scale(1);}
+25%{transform:translate(-50%,-50%) scale(0.82);}
+70%{transform:translate(-50%,-50%) scale(1.12);}
+100%{transform:translate(-50%,-50%) scale(1);}
+}
+
+
+
+/* ===================================================== */
+/* BIG RESULT POPUP (themed box over the wheel) */
+/* ===================================================== */
+
+@property --ang{
+syntax:"<angle>";
+initial-value:0deg;
+inherits:false;
+}
+
+.big-fruit{
+
+position:absolute;
+
+top:50%;
+left:50%;
+
+transform:translate(-50%,-50%);
+
+width:78%;
+aspect-ratio:1/1;
+
+background:var(--popup-bg,#fff);
+
+border-radius:30px;
+border:8px solid var(--rim1,#ff595e);
+
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+
+z-index:20;
+
+box-shadow:0 25px 45px rgba(0,0,0,0.35);
+
+animation:fruitBounce 0.8s ease;
+
+overflow:hidden;
+
+}
+
+.big-emoji{
+font-size:clamp(120px, 30vw, 280px);
+line-height:1.05;
+}
+
+.big-text{
+font-size:clamp(20px, 4.5vw, 38px);
+font-weight:bold;
+color:#333;
+margin-top:6px;
+}
+
+/* landed on the goal: glittery spinning rainbow border + shine */
+.big-fruit.goal{
+border:12px solid transparent;
+background:
+linear-gradient(var(--popup-bg,#fff), var(--popup-bg,#fff)) padding-box,
+conic-gradient(from var(--ang), var(--rim1), #fff, var(--rim2), var(--hub1), #fff, var(--rim1)) border-box;
+box-shadow:0 0 40px 12px var(--glow,#ffd700), 0 25px 45px rgba(0,0,0,0.35);
+animation:fruitBounce 0.8s ease, borderSpin 2s linear infinite;
+}
+
+@keyframes borderSpin{
+to{ --ang:360deg; }
+}
+
+.big-fruit.goal::after{
+content:"";
+position:absolute;
+top:-50%;
+left:-60%;
+width:40%;
+height:200%;
+background:linear-gradient(90deg, transparent, rgba(255,255,255,0.85), transparent);
+transform:rotate(20deg);
+animation:shineSweep 1.4s ease-in-out infinite;
+pointer-events:none;
+}
+
+@keyframes shineSweep{
+0%{left:-60%;}
+60%,100%{left:130%;}
+}
+
+.big-fruit.goal .big-emoji{
+filter:drop-shadow(0 0 14px var(--glow,#ffd700));
+animation:goalBounce 0.8s 0.6s ease-in-out infinite;
+}
+
+@keyframes goalBounce{
+0%,100%{transform:translateY(0) rotate(0);}
+25%{transform:translateY(-14px) rotate(-6deg);}
+75%{transform:translateY(-14px) rotate(6deg);}
+}
+
+@keyframes fruitBounce{
+
+0%{transform:translate(-50%,-50%) scale(0);}
+40%{transform:translate(-50%,-50%) scale(1.2);}
+60%{transform:translate(-50%,-50%) scale(0.9);}
+80%{transform:translate(-50%,-50%) scale(1.1);}
+100%{transform:translate(-50%,-50%) scale(1);}
+
+}
+/* ===================================================== */
+/* END OF BIG RESULT */
+/* ===================================================== */
+
+
+
+/* ✨ emojis flying off the wheel */
+
+#fxLayer{
+position:fixed;
+inset:0;
+pointer-events:none;
+overflow:hidden;
+z-index:50;
+}
+
+.fly-fx{
+position:absolute;
+transform:translate(-50%,-50%) scale(0.4);
+animation:flyOut 0.8s ease-out forwards;
+}
+
+@keyframes flyOut{
+0%{transform:translate(-50%,-50%) scale(0.4) rotate(0);opacity:1;}
+70%{opacity:1;}
+100%{transform:translate(calc(-50% + var(--x)), calc(-50% + var(--y))) scale(1.1) rotate(180deg);opacity:0;}
+}
+
+
+/* CONFETTI */
+
+.confetti{
+position:fixed;
+width:11px;
+height:11px;
+z-index:60;
+pointer-events:none;
+animation:confettiFall 1.4s linear forwards;
+}
+
+.confetti.emoji{
+width:auto;
+height:auto;
+background:none !important;
+line-height:1;
+}
+
+@keyframes confettiFall{
+
+0%{
+transform:translateY(0) rotate(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(500px) rotate(720deg);
+opacity:0;
+}
+
+}
+
+
+
+/* WIN POPUP */
+
+.winner-popup{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+z-index:55;
+background:
+linear-gradient(var(--popup-bg,#fff), var(--popup-bg,#fff)) padding-box,
+conic-gradient(from var(--ang), var(--rim1), #fff, var(--rim2), var(--hub1), #fff, var(--rim1)) border-box;
+border:14px solid transparent;
+padding:30px 60px;
+border-radius:30px;
+text-align:center;
+box-shadow:0 0 50px 16px var(--glow,#ffd700), 0 15px 40px rgba(0,0,0,0.4);
+animation:winnerIn 0.6s cubic-bezier(.34,1.56,.64,1), borderSpin 2s linear infinite;
+max-width:90vw;
+}
+
+.winner-popup.dog{ box-shadow:0 0 0 6px #ff3b3b, 0 0 50px 16px var(--glow,#ffd700), 0 15px 40px rgba(0,0,0,0.4); }
+.winner-popup.tiger{ box-shadow:0 0 0 6px #2f80ff, 0 0 50px 16px var(--glow,#ffd700), 0 15px 40px rgba(0,0,0,0.4); }
+
+.winner-emoji{
+font-size:clamp(90px, 18vw, 160px);
+line-height:1;
+animation:goalBounce 0.9s ease-in-out infinite;
+}
+
+.winner-text{
+font-size:clamp(32px, 6vw, 64px);
+font-weight:bold;
+color:#222;
+}
+
+.winner-popup .winner-text{ color:#222; }
+
+.winner-goal{
+font-size:clamp(36px, 6vw, 60px);
+margin-top:8px;
+letter-spacing:6px;
+}
+
+@keyframes winnerIn{
+from{transform:translate(-50%,-50%) scale(0.3);opacity:0;}
+to{transform:translate(-50%,-50%) scale(1);opacity:1;}
+}
+
+
+
+/* ======================================================
+   TABLET / PHONE / IPAD SINGLE COLUMN LAYOUT
+   ====================================================== */
+
+@media (orientation: portrait), (max-width: 1024px) {
+
+  #game-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #left-panel,
+  #right-panel {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+}
+
+
+/* ======================================================
+   TABLET STABILITY FIX (CandyTrack Trick)
+   Keeps game centered and scaled nicely on tablets
+   ====================================================== */
+
+@media (max-width: 1200px) {
+
+  #right-panel {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+  }
+
+}
+
+@media (max-width: 600px) {
+  .scoreboard{ flex-wrap:wrap; gap:12px; }
+  .team{ padding:8px 12px; }
+  .team-emoji, .apple{ font-size:38px; }
+  .pointer-arrow{ width:44px; height:52px; }
+  .pointer{ top:-22px; }
+}
+
+
+
+/* ===================================================== */
+/* 🌊 RIM EFFECT — slow soft waves washing round         */
+/* ===================================================== */
+
+@property --wash{
+syntax:"<angle>";
+initial-value:0deg;
+inherits:false;
+}
+
+.rim-fx{
+position:absolute;
+inset:0;
+border-radius:50%;
+pointer-events:none;
+z-index:2;
+/* only show on the rim ring, not over the slices */
+-webkit-mask:radial-gradient(closest-side, transparent 91.5%, #000 92.5%);
+mask:radial-gradient(closest-side, transparent 91.5%, #000 92.5%);
+}
+
+/* 🌊 WAVES */
+.wheel-container[data-rim="waves"] .rim-fx{
+background:
+conic-gradient(from var(--wash),
+  transparent 0deg,
+  rgba(255,255,255,0.0) 20deg,
+  rgba(255,255,255,0.85) 60deg,
+  var(--rim-light,#fff) 80deg,
+  rgba(255,255,255,0.0) 130deg,
+  transparent 180deg,
+  rgba(255,255,255,0.0) 200deg,
+  rgba(255,255,255,0.7) 240deg,
+  var(--rim-light,#fff) 260deg,
+  rgba(255,255,255,0.0) 310deg,
+  transparent 360deg);
+animation:washRound 9s linear infinite, wavePulse 3s ease-in-out infinite;
+}
+
+@keyframes wavePulse{
+0%,100%{opacity:0.65;}
+50%{opacity:1;}
+}
+
+@keyframes washRound{
+to{ --wash:360deg; }
+}
+
+
+
+/* the whole rim pulses with a soft glow */
+.wheel-rim{
+animation:rimGlow 3s ease-in-out infinite;
+}
+
+@keyframes rimGlow{
+0%,100%{ box-shadow:0 0 0 5px #fff, 0 0 0 9px var(--rim1,#ff595e), 0 14px 30px rgba(0,0,0,0.3), 0 0 30px 4px var(--glow,#ff595e); }
+50%{ box-shadow:0 0 0 5px #fff, 0 0 0 9px var(--rim1,#ff595e), 0 14px 30px rgba(0,0,0,0.3), 0 0 55px 14px var(--glow,#ff595e); }
+}
+
+
+
+/* ===================================================== */
+/* 📍 ARROW MOVES WHILE SPINNING (wheel-of-fortune flap) */
+/* ===================================================== */
+
+.pointer-arrow{
+transform-origin:50% 10%;
+}
+
+/* small jiggle the whole time it spins */
+.wheel-container.spinning .pointer-arrow{
+animation:arrowJiggle 0.18s ease-in-out infinite;
+}
+
+@keyframes arrowJiggle{
+0%,100%{transform:rotate(-3deg);}
+50%{transform:rotate(3deg);}
+}
+
+/* flap when a slice edge hits it (direction follows the wheel) */
+.pointer.flick-f{ animation:flickF 0.16s ease-out; }
+.pointer.flick-b{ animation:flickB 0.16s ease-out; }
+
+@keyframes flickF{
+0%{transform:translateX(-50%) rotate(0);}
+35%{transform:translateX(-50%) rotate(-20deg);}
+100%{transform:translateX(-50%) rotate(0);}
+}
+
+@keyframes flickB{
+0%{transform:translateX(-50%) rotate(0);}
+35%{transform:translateX(-50%) rotate(20deg);}
+100%{transform:translateX(-50%) rotate(0);}
+}
+
+
+
+/* ===================================================== */
+/* 🌟 GOAL POPUP — extra glittery, shimmery and moving   */
+/* ===================================================== */
+
+/* the box gently rocks and the glow breathes */
+.big-fruit.goal{
+animation:fruitBounce 0.8s ease, borderSpin 1.6s linear infinite, goalRock 2s 0.8s ease-in-out infinite;
+}
+
+@keyframes goalRock{
+0%,100%{transform:translate(-50%,-50%) rotate(0) scale(1); box-shadow:0 0 40px 12px var(--glow,#ffd700), 0 25px 45px rgba(0,0,0,0.35);}
+25%{transform:translate(-50%,-50%) rotate(-2deg) scale(1.03);}
+50%{box-shadow:0 0 70px 24px var(--glow,#ffd700), 0 25px 45px rgba(0,0,0,0.35);}
+75%{transform:translate(-50%,-50%) rotate(2deg) scale(1.03);}
+}
+
+/* moving glitter inside the box */
+.big-fruit.goal::before{
+content:"";
+position:absolute;
+inset:0;
+pointer-events:none;
+background-image:
+radial-gradient(circle, var(--rim1,#ffd700) 0 2px, transparent 3px),
+radial-gradient(circle, #ffffff 0 1.5px, transparent 2.5px),
+radial-gradient(circle, var(--rim2,#ff66cc) 0 2px, transparent 3px),
+radial-gradient(circle, var(--hub1,#ffd84d) 0 1.5px, transparent 2.5px);
+background-size:46px 46px, 31px 31px, 58px 58px, 23px 23px;
+background-position:0 0, 10px 14px, 20px 6px, 5px 18px;
+animation:glitterDrift 3s linear infinite, glitterTwinkle 0.5s ease-in-out infinite alternate;
+opacity:0.9;
+}
+
+@keyframes glitterDrift{
+to{ background-position:46px -46px, -21px 45px, 78px 64px, -18px -5px; }
+}
+
+@keyframes glitterTwinkle{
+from{opacity:0.45;}
+to{opacity:1;}
+}
+
+/* rainbow shimmer sweeping across, twice as often */
+.big-fruit.goal::after{
+background:linear-gradient(90deg, transparent, rgba(255,255,255,0.9), rgba(255,240,150,0.6), transparent);
+animation:shineSweep 1.1s ease-in-out infinite;
+}
+
+.big-fruit.goal .big-text{
+background:linear-gradient(90deg, var(--rim1,#ff595e), var(--hub2,#ff9f1c), var(--rim2,#ffca3a), var(--rim1,#ff595e));
+background-size:200% 100%;
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+animation:textShimmer 1.2s linear infinite;
+position:relative;
+z-index:1;
+}
+
+@keyframes textShimmer{
+to{ background-position:200% 0; }
+}
+
+.big-fruit .big-emoji{ position:relative; z-index:1; }
+
+/* popup shrinks away when it closes */
+.big-fruit.closing{
+animation:popAway 0.25s ease-in forwards !important;
+}
+
+@keyframes popAway{
+to{ transform:translate(-50%,-50%) scale(0.2); opacity:0; }
+}
