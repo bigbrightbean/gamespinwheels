@@ -70,6 +70,107 @@ const wordSets = {
 
 
   // --------------------
+  // CONTROLLED R — AR
+  // --------------------
+  controlled_ar: [
+    { word: "car", parts: ["c", "ar"], image: "zimages/controlledr_ar/car" },
+    { word: "jar", parts: ["j", "ar"], image: "zimages/controlledr_ar/jar" },
+    { word: "star", parts: ["st", "ar"], image: "zimages/controlledr_ar/star" },
+    { word: "bar", parts: ["b", "ar"], image: "zimages/controlledr_ar/bar" },
+    { word: "far", parts: ["f", "ar"], image: "zimages/controlledr_ar/far" },
+    { word: "arm", parts: ["ar", "m"], image: "zimages/controlledr_ar/arm" },
+    { word: "art", parts: ["ar", "t"], image: "zimages/controlledr_ar/art" },
+    { word: "cart", parts: ["c", "ar", "t"], image: "zimages/controlledr_ar/cart" },
+    { word: "card", parts: ["c", "ar", "d"], image: "zimages/controlledr_ar/card" },
+    { word: "yard", parts: ["y", "ar", "d"], image: "zimages/controlledr_ar/yard" },
+    { word: "hard", parts: ["h", "ar", "d"], image: "zimages/controlledr_ar/hard" },
+    { word: "park", parts: ["p", "ar", "k"], image: "zimages/controlledr_ar/park" },
+    { word: "dark", parts: ["d", "ar", "k"], image: "zimages/controlledr_ar/dark" },
+    { word: "bark", parts: ["b", "ar", "k"], image: "zimages/controlledr_ar/bark" },
+    { word: "shark", parts: ["sh", "ar", "k"], image: "zimages/controlledr_ar/shark" },
+    { word: "spark", parts: ["sp", "ar", "k"], image: "zimages/controlledr_ar/spark" },
+    { word: "farm", parts: ["f", "ar", "m"], image: "zimages/controlledr_ar/farm" },
+    { word: "harp", parts: ["h", "ar", "p"], image: "zimages/controlledr_ar/harp" },
+    { word: "sharp", parts: ["sh", "ar", "p"], image: "zimages/controlledr_ar/sharp" },
+    { word: "scarf", parts: ["sc", "ar", "f"], image: "zimages/controlledr_ar/scarf" },
+    { word: "barn", parts: ["b", "ar", "n"], image: "zimages/controlledr_ar/barn" },
+    { word: "yarn", parts: ["y", "ar", "n"], image: "zimages/controlledr_ar/yarn" },
+    { word: "chart", parts: ["ch", "ar", "t"], image: "zimages/controlledr_ar/chart" },
+    { word: "smart", parts: ["sm", "ar", "t"], image: "zimages/controlledr_ar/smart" },
+    { word: "start", parts: ["st", "ar", "t"], image: "zimages/controlledr_ar/start" },
+    { word: "march", parts: ["m", "ar", "ch"], image: "zimages/controlledr_ar/march" },
+    { word: "arch", parts: ["ar", "ch"], image: "zimages/controlledr_ar/arch" },
+    { word: "tart", parts: ["t", "ar", "t"], image: "zimages/controlledr_ar/tart" }
+  ],
+
+  // --------------------
+  // CONTROLLED R — ER
+  // --------------------
+  controlled_er: [
+    { word: "her", parts: ["h", "er"], image: "zimages/controlledr_er/her" },
+    { word: "fern", parts: ["f", "er", "n"], image: "zimages/controlledr_er/fern" },
+    { word: "herd", parts: ["h", "er", "d"], image: "zimages/controlledr_er/herd" },
+    { word: "perch", parts: ["p", "er", "ch"], image: "zimages/controlledr_er/perch" },
+    { word: "verb", parts: ["v", "er", "b"], image: "zimages/controlledr_er/verb" },
+    { word: "stern", parts: ["st", "er", "n"], image: "zimages/controlledr_er/stern" },
+    { word: "clerk", parts: ["cl", "er", "k"], image: "zimages/controlledr_er/clerk" },
+    { word: "germ", parts: ["g", "er", "m"], image: "zimages/controlledr_er/germ" },
+    { word: "term", parts: ["t", "er", "m"], image: "zimages/controlledr_er/term" },
+    { word: "serve", parts: ["s", "er", "v", "e"], image: "zimages/controlledr_er/serve" },
+    { word: "nerve", parts: ["n", "er", "v", "e"], image: "zimages/controlledr_er/nerve" },
+    { word: "swerve", parts: ["sw", "er", "v", "e"], image: "zimages/controlledr_er/swerve" },
+    { word: "tiger", parts: ["t", "i", "g", "er"], image: "zimages/controlledr_er/tiger" },
+    { word: "letter", parts: ["l", "e", "tt", "er"], image: "zimages/controlledr_er/letter" },
+    { word: "butter", parts: ["b", "u", "tt", "er"], image: "zimages/controlledr_er/butter" },
+    { word: "ladder", parts: ["l", "a", "dd", "er"], image: "zimages/controlledr_er/ladder" },
+    { word: "hammer", parts: ["h", "a", "mm", "er"], image: "zimages/controlledr_er/hammer" },
+    { word: "river", parts: ["r", "i", "v", "er"], image: "zimages/controlledr_er/river" },
+    { word: "sister", parts: ["s", "i", "s", "t", "er"], image: "zimages/controlledr_er/sister" },
+    { word: "winter", parts: ["w", "i", "n", "t", "er"], image: "zimages/controlledr_er/winter" },
+    { word: "spider", parts: ["sp", "i", "d", "er"], image: "zimages/controlledr_er/spider" },
+    { word: "flower", parts: ["fl", "ow", "er"], image: "zimages/controlledr_er/flower" },
+    { word: "dinner", parts: ["d", "i", "nn", "er"], image: "zimages/controlledr_er/dinner" },
+    { word: "number", parts: ["n", "u", "m", "b", "er"], image: "zimages/controlledr_er/number" },
+    { word: "silver", parts: ["s", "i", "l", "v", "er"], image: "zimages/controlledr_er/silver" },
+    { word: "zipper", parts: ["z", "i", "pp", "er"], image: "zimages/controlledr_er/zipper" },
+    { word: "monster", parts: ["m", "o", "n", "st", "er"], image: "zimages/controlledr_er/monster" },
+    { word: "finger", parts: ["f", "i", "ng", "er"], image: "zimages/controlledr_er/finger" }
+  ],
+
+  // --------------------
+  // CONTROLLED R — UR
+  // --------------------
+  controlled_ur: [
+    { word: "fur", parts: ["f", "ur"], image: "zimages/controlledr_ur/fur" },
+    { word: "burn", parts: ["b", "ur", "n"], image: "zimages/controlledr_ur/burn" },
+    { word: "turn", parts: ["t", "ur", "n"], image: "zimages/controlledr_ur/turn" },
+    { word: "hurt", parts: ["h", "ur", "t"], image: "zimages/controlledr_ur/hurt" },
+    { word: "curl", parts: ["c", "ur", "l"], image: "zimages/controlledr_ur/curl" },
+    { word: "surf", parts: ["s", "ur", "f"], image: "zimages/controlledr_ur/surf" },
+    { word: "church", parts: ["ch", "ur", "ch"], image: "zimages/controlledr_ur/church" },
+    { word: "churn", parts: ["ch", "ur", "n"], image: "zimages/controlledr_ur/churn" },
+    { word: "burp", parts: ["b", "ur", "p"], image: "zimages/controlledr_ur/burp" },
+    { word: "purr", parts: ["p", "ur", "r"], image: "zimages/controlledr_ur/purr" },
+    { word: "purse", parts: ["p", "ur", "s", "e"], image: "zimages/controlledr_ur/purse" },
+    { word: "nurse", parts: ["n", "ur", "s", "e"], image: "zimages/controlledr_ur/nurse" },
+    { word: "curve", parts: ["c", "ur", "v", "e"], image: "zimages/controlledr_ur/curve" },
+    { word: "blur", parts: ["bl", "ur"], image: "zimages/controlledr_ur/blur" },
+    { word: "curb", parts: ["c", "ur", "b"], image: "zimages/controlledr_ur/curb" },
+    { word: "turtle", parts: ["t", "ur", "t", "l", "e"], image: "zimages/controlledr_ur/turtle" },
+    { word: "purple", parts: ["p", "ur", "p", "l", "e"], image: "zimages/controlledr_ur/purple" },
+    { word: "burger", parts: ["b", "ur", "g", "er"], image: "zimages/controlledr_ur/burger" },
+    { word: "turkey", parts: ["t", "ur", "k", "ey"], image: "zimages/controlledr_ur/turkey" },
+    { word: "turf", parts: ["t", "ur", "f"], image: "zimages/controlledr_ur/turf" },
+    { word: "burst", parts: ["b", "ur", "s", "t"], image: "zimages/controlledr_ur/burst" },
+    { word: "slurp", parts: ["sl", "ur", "p"], image: "zimages/controlledr_ur/slurp" },
+    { word: "hurdle", parts: ["h", "ur", "d", "l", "e"], image: "zimages/controlledr_ur/hurdle" },
+    { word: "return", parts: ["r", "e", "t", "ur", "n"], image: "zimages/controlledr_ur/return" },
+    { word: "curly", parts: ["c", "ur", "l", "y"], image: "zimages/controlledr_ur/curly" },
+    { word: "turnip", parts: ["t", "ur", "n", "i", "p"], image: "zimages/controlledr_ur/turnip" }
+  ],
+
+
+  // --------------------
   // LONG VOWELS
   // --------------------
   longvowels_a: [
@@ -94,6 +195,40 @@ const wordSets = {
     { word: "plane", parts: ["pl", "a", "n", "e"], image: "zimages/longvowels/a_plane" } // new word
   ],
 
+
+  // --------------------
+  // LONG VOWEL — E  (e_e, open e, ee, ea)  — max 5 sounds
+  // --------------------
+  longvowels_e: [
+    { word: "these", parts: ["th", "e", "s", "e"], image: "zimages/longvowels/e_these" },
+    { word: "theme", parts: ["th", "e", "m", "e"], image: "zimages/longvowels/e_theme" },
+    { word: "scene", parts: ["sc", "e", "n", "e"], image: "zimages/longvowels/e_scene" },
+    { word: "me", parts: ["m", "e"], image: "zimages/longvowels/e_me" },
+    { word: "he", parts: ["h", "e"], image: "zimages/longvowels/e_he" },
+    { word: "we", parts: ["w", "e"], image: "zimages/longvowels/e_we" },
+    { word: "she", parts: ["sh", "e"], image: "zimages/longvowels/e_she" },
+    { word: "bee", parts: ["b", "ee"], image: "zimages/longvowels/e_bee" },
+    { word: "tree", parts: ["tr", "ee"], image: "zimages/longvowels/e_tree" },
+    { word: "feet", parts: ["f", "ee", "t"], image: "zimages/longvowels/e_feet" },
+    { word: "seed", parts: ["s", "ee", "d"], image: "zimages/longvowels/e_seed" },
+    { word: "sheep", parts: ["sh", "ee", "p"], image: "zimages/longvowels/e_sheep" },
+    { word: "green", parts: ["gr", "ee", "n"], image: "zimages/longvowels/e_green" },
+    { word: "queen", parts: ["qu", "ee", "n"], image: "zimages/longvowels/e_queen" },
+    { word: "wheel", parts: ["wh", "ee", "l"], image: "zimages/longvowels/e_wheel" },
+    { word: "teeth", parts: ["t", "ee", "th"], image: "zimages/longvowels/e_teeth" },
+    { word: "cheese", parts: ["ch", "ee", "s", "e"], image: "zimages/longvowels/e_cheese" },
+    { word: "sleep", parts: ["sl", "ee", "p"], image: "zimages/longvowels/e_sleep" },
+    { word: "leaf", parts: ["l", "ea", "f"], image: "zimages/longvowels/e_leaf" },
+    { word: "seal", parts: ["s", "ea", "l"], image: "zimages/longvowels/e_seal" },
+    { word: "beach", parts: ["b", "ea", "ch"], image: "zimages/longvowels/e_beach" },
+    { word: "peach", parts: ["p", "ea", "ch"], image: "zimages/longvowels/e_peach" },
+    { word: "eat", parts: ["ea", "t"], image: "zimages/longvowels/e_eat" },
+    { word: "sweet", parts: ["sw", "ee", "t"], image: "zimages/longvowels/e_sweet" },
+    { word: "meat", parts: ["m", "ea", "t"], image: "zimages/longvowels/e_meat" },
+    { word: "sea", parts: ["s", "ea"], image: "zimages/longvowels/e_sea" },
+    { word: "team", parts: ["t", "ea", "m"], image: "zimages/longvowels/e_team" },
+    { word: "dream", parts: ["dr", "ea", "m"], image: "zimages/longvowels/e_dream" }
+  ],
 
   longvowels_i: [
     { word: "bride", parts: ["br", "i", "d", "e"], image: "zimages/longvowels/i_bride" },
@@ -553,9 +688,30 @@ const wordSets = {
 /* ----------------------------------------------- */
 
 const urlParams = new URLSearchParams(window.location.search)
-const selectedSet = urlParams.get("set")
+const selectedSet = urlParams.get("set") || ""
 
-const words = wordSets[selectedSet] || wordSets.controlled_or
+/* ?set=longvowels_a                 -> one sound
+   ?set=longvowels_a,diagraphs_sh    -> several sounds mixed together
+   ?set=all                          -> every sound in wordSets        */
+let chosenKeys = selectedSet.toLowerCase() === "all"
+  ? Object.keys(wordSets)
+  : selectedSet.split(",").map(k => k.trim()).filter(k => wordSets[k])
+
+/* nothing valid picked? fall back to the old default */
+if(chosenKeys.length === 0) chosenKeys = ["controlled_or"]
+
+/* join all picked lists into one, skipping exact duplicates (same image) */
+const words = []
+const seenWords = new Set()
+chosenKeys.forEach(key => {
+  wordSets[key].forEach(w => {
+    const id = w.image || w.word
+    if(!seenWords.has(id)){
+      seenWords.add(id)
+      words.push(w)
+    }
+  })
+})
 
 let currentIndex = 0
 let selectedLetters = []
